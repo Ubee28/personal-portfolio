@@ -1,0 +1,104 @@
+.navigation{
+   height: 80px;
+   background: var(--surface-color);
+   box-shadow: var(--shadow-sm);
+}
+
+.navigation .container{
+    display: flex;
+    height: 100%;
+}
+
+.left-section{
+    flex: 1;
+    /* background-color: lightblue; */
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    
+}
+
+.logo{
+    font-family: var(--heading-font);
+    font-size: var(--font-size-2xl);
+    font-weight: var(--font-weight-extrabold);
+    color: var(--primary-color);
+    text-decoration: none;
+    line-height: var(--line-height-tight);
+
+}
+
+.logo-dot{
+    display: inline-block;
+    height: var(--space-2);
+    width: var(--space-2);
+    background-color: var(--accent-color);
+    border-radius: var(--radius-circle);
+}
+
+.middle-section{
+    flex: 3;
+    /* background-color: lightpink; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.nav-links{
+    display: flex;
+    gap: var(--space-7);
+   
+}
+
+.nav-links a{
+    text-decoration: none;
+    font-weight: var(--font-weight-medium);
+    color: var(--primary-color);  
+}
+
+.nav-links a:hover{
+    color: var(--accent-color);
+}
+
+.right-section{
+    flex: 1;
+    /* background-color: lightblue; */
+    display: flex;
+    justify-content: end;
+    align-items: center; 
+
+}
+
+.resume-link{
+    display: inline-flex;
+    border: 1px solid var(--primary-color);
+    padding: var(--space-3) var(--space-5);
+    text-decoration: none;
+    border-radius: var(--radius-xl);
+    color: var(--primary-color);
+    background: transparent;
+    gap: var(--space-2);
+    align-items: center;
+    justify-content: center;
+    font-weight: var(--font-weight-semibold);
+    transition: background .5s, color .5s;
+
+}
+
+.resume-link:hover{
+    background: var(--primary-color);
+    color: var(--surface-color);
+}
+
+.download-icon{
+    height: var(--space-4);
+    width: var(--space-4);
+}
+
+.resume-link:focus-visible{
+    outline: 2px solid var(--accent-color);
+    outline-offset: var(--space-1);
+}
+
+
