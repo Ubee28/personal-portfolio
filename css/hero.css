@@ -1,0 +1,223 @@
+
+.hero-section .container{
+    display: grid;
+    grid-template-columns: 45fr 55fr;
+    min-height: 525px;
+
+}
+
+.hero-text-content{
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+}
+
+.hero-eyebrow{
+    margin-top: var(--space-6);
+    letter-spacing: 0.2ch;
+}
+
+.hero-eyebrow small{
+    color: var(--accent-color);
+    font-weight: var(--font-weight-bold);
+}
+
+.hero-heading h1{
+    max-width: 10ch;
+    font-weight: var(--font-weight-extrabold);
+    font-size: var(--font-size-4xl);
+    line-height: 1.05;
+}
+
+.hero-tagline p{
+    max-width: 40ch;
+    font-weight: var(--font-weight-medium);
+    line-height: 1.4;
+}
+
+.hero-tagline span{
+    color: var(--accent-color);
+    font-weight: var(--font-weight-bold);
+}
+
+.hero-description p{
+    max-width: 45ch;
+    font-size: var(--font-size-sm);
+}
+.hero-actions{
+    display: flex;
+    gap: var(--space-4);
+}
+
+.hero-actions a{
+    display: inline-flex;
+    align-items: center;
+    padding: var(--space-2) var(--space-4);
+    text-decoration: none;
+    border-radius: var(--radius-lg);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+    gap: var(--space-2);
+}
+
+.hero-actions a:focus-visible{
+    outline: 2px solid var(--accent-color);
+    outline-offset: var(--space-1);
+}
+
+.hero-primary-btn{
+    background-color: var(--accent-color);
+    color: var(--surface-color);
+    transition: background-color .3s;
+}
+
+.hero-primary-btn:hover{
+    background-color: var(--primary-color);
+}
+
+.hero-primary-btn svg{
+    height: var(--space-4);
+    width: var(--space-4);
+}
+.hero-secondary-btn{
+    background-color: transparent;
+    border: 1px solid var(--primary-color);
+    color: var(--primary-color);
+    transition: background-color .3s, color .3s;
+}
+
+.hero-secondary-btn:hover{
+    background-color: var(--primary-color);
+    color: var(--surface-color);
+}
+
+.hero-socials{
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-4);
+}
+
+.hero-socials svg{
+    fill: var(--primary-color);
+    transition: fill .3s;
+
+}
+
+.hero-socials a:hover svg {
+    fill: var(--accent-color);
+}
+
+.hero-socials a:focus-visible{
+    outline: 2px solid var(--accent-color);
+    outline-offset: var(--space-1);
+}
+
+.social-divider{
+    width: 1px;
+    height: var(--space-5);
+    background-color: #CBD5E1;
+}
+
+
+
+.hero-visual-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+}
+
+.hero-image-wrapper{
+    position: relative;
+    height: 400px;
+    width: 100%;
+}
+
+ .hero-blob{
+    position: absolute;
+    top: 20%;
+    left: 2%;
+    z-index: 1;
+    width: 440px;
+    height: 360px;
+    border-radius: 70% 80% 90% 60%;
+    transform: rotate(25deg);
+    background-color: color-mix(
+        in srgb,
+        var(--accent-color) 25%,
+        var(--surface-color)
+    );
+}
+
+.hero-dot-grid{
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: repeat(5, 6px);
+    gap: var(--space-2);
+
+}
+
+.hero-dot-grid span{
+    width: 4px;
+    height: 4px;
+    background-color: var(--accent-color);
+    border-radius: var(--radius-circle);
+}
+
+.hero-portrait-placeholder{
+    position: absolute;
+    left: 5%;
+    bottom: -70px;
+    z-index: 2;
+
+}
+
+.hero-portrait {
+    height: 500px;
+}
+
+.hero-badge{
+    position: absolute;
+    bottom: 2%;
+    right: 15%;
+    z-index: 3;
+    padding: var(--space-3) var(--space-7);
+    box-shadow: var(--shadow-md);
+    border-radius: var(--radius-xl);
+    background-color: var(--surface-color);
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-4);
+}
+
+.hero-badge div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.hero-badge div:first-child{
+    padding: var(--space-2);
+    background-color: color-mix(
+        in srgb,
+        var(--accent-color) 25%,
+        var(--surface-color)
+    );
+
+    border-radius: var(--radius-circle);
+
+}
+
+.hero-badge svg{
+    stroke: var(--accent-color);
+}
+
+.projects-section{
+    box-shadow: var(--shadow-md);
+}
