@@ -25,11 +25,14 @@
 
 .logo{
 
-    font: var(--font-weight-extrabold) 1.625rem/1 var(--heading-font);
+    font: 800 1.625rem/1 var(--display-font);
     color: var(--primary-color);
     text-decoration: none;
     line-height: 1;
     letter-spacing: -0.08em;
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.1875rem;
 
 }
 
