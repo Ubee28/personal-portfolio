@@ -67,7 +67,7 @@
 
 .hero-primary-btn{
     background-color: var(--accent-color);
-    color: var(--surface-color);
+    color: var(--button-text-color);
     transition: background-color .3s;
 }
 

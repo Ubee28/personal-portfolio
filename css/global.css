@@ -4,8 +4,14 @@
     box-sizing: border-box;
 }
 
-:root {
+:root{
 
+    color-scheme: light;
+
+    /* =========================
+       Component Dimensions
+    ========================= */
+    --header-height: 4.5rem;
 
     /* =========================
        Reuseable Container
@@ -14,15 +20,45 @@
     --container-max-width: 75rem;
     --container-padding: var(--space-5);
 
-
     /* =========================
        Colour Palette
     ========================= */
-    --primary-color: #14233B;
-    --accent-color: #2563EB;
-    --highlight-color: #FACC15;
-    --canvas-color: #F8FAFC;
-    --surface-color: #FFFFFF;
+         /*  Primitive Colour Tokens */
+        --color-navy: #14233B;
+        --color-blue: #2563EB;
+        --color-yellow: #FACC15;
+        --color-green: #16A34A;
+        --color-slate: #F8FAFC;
+        --color-slate-medium: #64748B;
+        --color-slate-light: #E2E8F0;
+        --color-white: #FFFFFF;
+        --color-dark-canvas: #0B1321;
+        --color-light-blue: #92B9FF;
+        --color-muted-slate: #AABBD1;
+        --color-dark-border: #2C3D54;
+        --color-dark-surface: #121F32;
+        --color-off-white: #EDF4FF;
+        --color-deep-navy: #10203B;
+        --color-soft-blue: #1D3153;
+        --color-subtle-blue: #E9F0FF;
+        --color-nav-background-light: rgba(248, 250, 252, 0.94);
+        --color-nav-background-dark: rgba(11, 19, 33, 0.94);
+
+    /* =========================
+    Semantic Colour Tokens
+    ========================= */
+
+       --primary-color: var(--color-navy);
+       --accent-color:  var(--color-blue);
+       --success-color: var(--color-green);
+       --highlight-color: var(--color-yellow);
+       --canvas-color: var(--color-slate);
+       --surface-color: var(--color-white);
+       --button-text-color: var(--color-white);
+       --border-color: var(--color-slate-light);
+       --muted-text-color: var(--color-slate-medium);
+       --accent-soft-color: var(--color-subtle-blue);
+       --nav-background-color: var(--color-nav-background-light);
 
     /* =========================
        Font Families
@@ -90,19 +126,32 @@
      /* =========================
        Box Shadow
     ========================= */
-    --shadow-sm:	0 2px 4px rgba(20, 35, 59, 0.06);
-    --shadow-md:	0 4px 12px rgba(20, 35, 59, 0.10);
-    --shadow-lg:	0 8px 24px rgba(20, 35, 59, 0.12);
-    --shadow-xl:	0 16px 40px rgba(20, 35, 59, 0.16);
+    --shadow-sm: 0 2px 4px rgba(20, 35, 59, 0.06);
+    --shadow-md: 0 4px 12px rgba(20, 35, 59, 0.10);
+    --shadow-lg: 0 8px 24px rgba(20, 35, 59, 0.12);
+    --shadow-xl: 0 16px 40px rgba(20, 35, 59, 0.16);
 
+}
+
+:root[data-theme="dark"]{
+
+      color-scheme: dark;
+    --primary-color: var(--color-off-white);
+    --surface-color: var(--color-dark-surface);
+    --canvas-color: var(--color-dark-canvas);
+    --accent-color: var(--color-light-blue);
+    --muted-text-color: var(--color-muted-slate);
+    --border-color: var(--color-dark-border);
+    --button-text-color: var(--color-deep-navy);
+    --accent-soft-color: var(--color-soft-blue);
+    --nav-background-color: var(--color-nav-background-dark);
 
 }
 
 
-.container{
-    width: 100%;
-    max-width: var(--container-max-width);
-    padding: 0 var(--container-padding);
+.container {
+    width: calc(100% - 4.5rem);
+    max-width: 76.25rem;
     margin: 0 auto;
 }
 
@@ -120,7 +169,6 @@ body{
 .page-wrapper{
     width: 100%;
     background-color: var(--canvas-color);
-    margin-top: var(--space-3);
     border-radius: var(--radius-lg);
 }
 

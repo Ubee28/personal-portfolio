@@ -29,6 +29,8 @@ activities, breaks and progress throughout the project.
 | 005 | Dec 10, 2026 | Incomplete | 53m 03s | 45m 31s (partial) |
 | 006 | Dec 11, 2026 | 7h 42m 16s | Duration unconfirmed | 1h 49m 41s (partial) |
 | 007 | Dec 12, 2026 | 1h 58m 11s | ~1 hour | ~58m 11s |
+| 008 | Dec 13, 2026 | 29m 03s | None reported | 29m 03s |
+| 009 | Dec 16–20, 2026 | Intermittent sessions | Unconfirmed | Unmeasured |
 
 ## Session Checkpoints
 
@@ -41,6 +43,7 @@ activities, breaks and progress throughout the project.
 | 005 | 9:48:21 AM | Unrecorded |
 | 006 | 9:28:24 AM | 5:10:40 PM |
 | 007 | 11:25:53 AM | 1:24:04 PM |
+| 008 | 11:06:34 PM | 11:35:37 PM |
 
 ## Break and Return Log
 
@@ -60,8 +63,9 @@ activities, breaks and progress throughout the project.
 - Sprint 005: 45m 31s (partial)
 - Sprint 006: 1h 49m 41s (partial)
 - Sprint 007: 58m 11s
+- Sprint 008: 29m 03s
 
-Total accounted estimated working time: 9h 32m 17s.
+Total accounted estimated working time: 10h 01m 20s.
 
 This total excludes unmeasured development intervals
 and does not represent the complete time spent on
@@ -91,6 +95,8 @@ the project.
 - [Sprint 005](sprints/sprint-005.md)
 - [Sprint 006](sprints/sprint-006.md)
 - [Sprint 007](sprints/sprint-007.md)
+- [Sprint 008](sprints/sprint-008.md)
+- [Sprint 009](sprints/sprint-009.md)
 
 ## Recording Limitations
 
