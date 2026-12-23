@@ -4,7 +4,7 @@
 
 .hero-section .container{
     display: grid;
-    grid-template-columns: 1.08fr 0.92fr;
+    grid-template-columns: 1.04fr 1fr;
     min-height: 525px;
     gap: 3.125rem;
     align-items: center;
@@ -166,8 +166,6 @@
     background-color: #CBD5E1;
 }
 
-
-
 .hero-visual-content{
     display: flex;
     flex-direction: column;
@@ -176,16 +174,45 @@
 
 }
 
+.hero-visual-label{
+    position: absolute;
+    top: 1.25rem;
+    left: 1.125rem;
+    font-family: monospace;
+    font-size: var(--font-size-xs);
+    font-weight: Regular;
+    letter-spacing: 0.08em;
+    color: var(--muted-text-color);
+    z-index: 3;
+}
+
 .hero-image-wrapper{
     position: relative;
-    height: 400px;
+    height: 550px;
     width: 100%;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-2xl);
+    background: var(--surface-color);
+    overflow: hidden;
+}
+
+.hero-image-wrapper::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background-image:
+        linear-gradient(var(--border-color) 1px, transparent 1px),
+        linear-gradient(90deg, var(--border-color) 1px, transparent 1px);
+    mask-image: linear-gradient(black, transparent 80%);
+    background-size: 2.25rem 2.25rem;
+    opacity: 0.52;
 }
 
  .hero-blob{
     position: absolute;
-    top: 20%;
-    left: 2%;
+    top: 27%;
+    left: 12%;
     z-index: 1;
     width: 440px;
     height: 360px;
@@ -198,30 +225,12 @@
     );
 }
 
-.hero-dot-grid{
-    position: absolute;
-    top: 0;
-    right: 0;
-    z-index: 1;
-    display: grid;
-    grid-template-columns: repeat(5, 6px);
-    gap: var(--space-2);
-
-}
-
-.hero-dot-grid span{
-    width: 4px;
-    height: 4px;
-    background-color: var(--accent-color);
-    border-radius: var(--radius-circle);
-}
 
 .hero-portrait-placeholder{
     position: absolute;
-    left: 5%;
-    bottom: -70px;
+    left: 10%;
+    bottom: 0;
     z-index: 2;
-
 }
 
 .hero-portrait {
@@ -230,11 +239,12 @@
 
 .hero-badge{
     position: absolute;
-    bottom: 2%;
+    bottom: 14%;
     right: 15%;
     z-index: 3;
     padding: var(--space-3) var(--space-7);
     box-shadow: var(--shadow-md);
+    border: 1px solid var(--border-color);
     border-radius: var(--radius-xl);
     background-color: var(--surface-color);
     display: inline-flex;
